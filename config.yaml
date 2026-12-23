@@ -5,7 +5,7 @@ webhook: ""
 
 # Verband/Circuit
 federation: "TTVN"
-circuit: "TTVN-Race 26"
+circuit: "TTVN-Race 27"
 
 # Anzahl zusätzlicher Monate neben dem aktuellen
 months_advance: 3
