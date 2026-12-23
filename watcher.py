@@ -3,19 +3,26 @@
 click-tt Tournament Watcher
 - Überwacht offizielle click-tt Turnier-Übersichten auf neue Turniere
 - Überwacht Anmeldungen von Personen aus einer Watchlist (Haupt + Warteliste)
-- Spezial-Logik für "self": checkt am Meldeschlusstag ab 12 Uhr stündlich,
-  ob man von der Warteliste ins Hauptfeld gerutscht ist
+- Spezial-Logik für "self": Warteliste→Hauptfeld-Nachrück-Benachrichtigung
 - Sendet Benachrichtigungen an einen Discord-Webhook
 
-Zwei Modi:
-- Normal (default): alle 6h — neue Turniere, Watchlist-Treffer, Status-Tracking
-- Waitlist (via arg oder WATCHER_MODE=waitlist): jede Stunde ab Meldeschluss-Tag
-  12 Uhr bis Turniertag 12 Uhr, checkt nur Turniere mit self auf Warteliste
+Modi:
+- Normal: alle 6h, Rundumschlag
+- Waitlist: jede Stunde, nur Nachrück-Check im Zeitfenster
+
+Session-Handling:
+- Baut eine Session mit Cookies und vollständigen Browser-Headern auf,
+  damit click-tt uns nicht als Bot blockt (403).
+- Warm-up-Request an die Startseite setzt die Session-Cookies.
 """
+import gzip
+import http.cookiejar
 import json
 import os
 import re
 import sys
+import time
+import zlib
 from datetime import datetime, timedelta
 from pathlib import Path
 from urllib.parse import quote_plus
@@ -27,15 +34,80 @@ import yaml
 STATE_FILE = Path("state.json")
 CONFIG_FILE = Path("config.yaml")
 
+BASE_URL = "https://ttvn.click-tt.de"
+WARMUP_URL = BASE_URL + "/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/home?federation=TTVN"
 
-def http_get(url: str) -> str:
-    req = urllib.request.Request(url, headers={
-        "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-        "Accept-Language": "de-DE,de;q=0.9,en;q=0.8",
-    })
-    with urllib.request.urlopen(req, timeout=30) as resp:
+# Globale Session (lazy init)
+_opener = None
+_last_request_time = 0.0
+MIN_REQUEST_INTERVAL = 0.4  # Sekunden zwischen Requests
+
+
+def _browser_headers(referer=None, first=False):
+    """Vollständige Chrome-ähnliche Headers."""
+    h = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
+        "Accept-Language": "de-DE,de;q=0.9,en-US;q=0.8,en;q=0.7",
+        # Nur gzip/deflate, weil urllib brotli/zstd nicht nativ kann
+        "Accept-Encoding": "gzip, deflate",
+        "Upgrade-Insecure-Requests": "1",
+        "sec-ch-ua": '"Google Chrome";v="159", "Not/A)Brand";v="8", "Chromium";v="159"',
+        "sec-ch-ua-mobile": "?0",
+        "sec-ch-ua-platform": '"Windows"',
+        "Sec-Fetch-Dest": "document",
+        "Sec-Fetch-Mode": "navigate",
+        "Sec-Fetch-Site": "none" if first else "same-origin",
+        "Sec-Fetch-User": "?1",
+        "Cache-Control": "max-age=0",
+    }
+    if referer:
+        h["Referer"] = referer
+    return h
+
+
+def _get_opener():
+    """Erzeugt (einmalig) einen URL-Opener mit CookieJar und macht Warm-up."""
+    global _opener
+    if _opener is not None:
+        return _opener
+    cj = http.cookiejar.CookieJar()
+    _opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj))
+    print(f"INFO: Session-Warmup bei {WARMUP_URL}")
+    try:
+        req = urllib.request.Request(WARMUP_URL, headers=_browser_headers(first=True))
+        with _opener.open(req, timeout=30) as resp:
+            resp.read()  # Body verwerfen, Cookies werden gesetzt
+        n = sum(1 for _ in cj)
+        print(f"INFO: Warmup OK ({n} Cookies gesetzt)")
+    except Exception as e:
+        print(f"WARN: Warmup fehlgeschlagen: {type(e).__name__}: {e}")
+    time.sleep(0.5)
+    return _opener
+
+
+def http_get(url):
+    """HTTP GET mit Session, Headern, Delay, Dekompression."""
+    global _last_request_time
+    # Mindestabstand einhalten
+    delta = time.time() - _last_request_time
+    if delta < MIN_REQUEST_INTERVAL:
+        time.sleep(MIN_REQUEST_INTERVAL - delta)
+    _last_request_time = time.time()
+
+    opener = _get_opener()
+    headers = _browser_headers(referer=BASE_URL + "/", first=False)
+    req = urllib.request.Request(url, headers=headers)
+    with opener.open(req, timeout=30) as resp:
         raw = resp.read()
+        ce = (resp.headers.get("Content-Encoding") or "").lower()
+        if ce == "gzip":
+            raw = gzip.decompress(raw)
+        elif ce == "deflate":
+            try:
+                raw = zlib.decompress(raw)
+            except zlib.error:
+                raw = zlib.decompress(raw, -zlib.MAX_WBITS)
         ct = resp.headers.get("Content-Type", "")
         charset = "utf-8"
         if "charset=" in ct:
@@ -131,7 +203,6 @@ def strip_tags(html):
 
 
 def parse_date_de(s):
-    """Parsed 'DD.MM.YYYY HH:MM' oder 'DD.MM.YYYY' zu datetime, oder None."""
     if not s:
         return None
     s = s.strip()
@@ -144,7 +215,6 @@ def parse_date_de(s):
 
 
 def parse_tournament_date(s):
-    """Parsed 'Di. 20.10.2026 19:00 Uhr' zu datetime."""
     if not s:
         return None
     m = re.search(r'(\d{1,2})\.(\d{1,2})\.(\d{4})(?:\s+(\d{1,2}):(\d{2}))?', s)
@@ -183,7 +253,7 @@ def parse_calendar(html, base_url):
         if rel_url.startswith("http"):
             full_url = rel_url
         else:
-            full_url = "https://ttvn.click-tt.de" + rel_url
+            full_url = BASE_URL + rel_url
         full_url = full_url.replace("&amp;", "&")
         cells = re.findall(r'<td[^>]*>(.*?)</td>', row_html, re.IGNORECASE | re.DOTALL)
         cell_texts = [strip_tags(c) for c in cells]
@@ -193,11 +263,9 @@ def parse_calendar(html, base_url):
         warteliste = cell_texts[3] if len(cell_texts) > 3 else ""
         region = cell_texts[4] if len(cell_texts) > 4 else ""
         altersklasse = cell_texts[6] if len(cell_texts) > 6 else ""
+        # Serien-Prefix dynamisch entfernen: alles das mit "TTVN-Race YYYY " beginnt
         verein = titel_full
-        for series_name in ["TTVN-Race 2026", "TTVN-Race 2025", "TTVN-Race 2027"]:
-            if verein.startswith(series_name):
-                verein = verein[len(series_name):].strip()
-                break
+        verein = re.sub(r'^TTVN-Race\s+\d{2,4}\s+', '', verein).strip()
         tournaments.append({
             "id": tid, "url": full_url, "verein": verein, "date": date_str,
             "region": region, "kapazitaet": kapazitaet,
@@ -223,14 +291,13 @@ def parse_detail_competition_urls(html):
         if rel_url.startswith("http"):
             full_url = rel_url
         else:
-            full_url = "https://ttvn.click-tt.de" + rel_url
+            full_url = BASE_URL + rel_url
         full_url = full_url.replace("&amp;", "&")
         urls.append(full_url)
     return urls
 
 
 def parse_meldeschluss(html):
-    """Findet den Meldeschluss. Format: '19.10.2026 23:59'"""
     plain = strip_tags(html)
     m = re.search(
         r'Meldeschluss:?\s*(\d{1,2}\.\d{1,2}\.\d{4}(?:\s+\d{1,2}:\d{2})?)',
@@ -241,13 +308,9 @@ def parse_meldeschluss(html):
     return parse_date_de(m.group(1))
 
 
-# ===== Teilnehmerliste mit Warteliste-Unterscheidung =====
+# ===== Teilnehmerliste =====
 
 def parse_player_list_with_status(html):
-    """
-    Rückgabe: {'main': [...], 'wait': [...]}
-    Hauptliste vs. Warteliste wird über Überschriften VOR den Tabellen erkannt.
-    """
     result = {"main": [], "wait": []}
     seen_main = set()
     seen_wait = set()
@@ -348,9 +411,6 @@ def run_normal():
     print(f"INFO: State geladen: {len(state['tournaments'])} bekannte Turniere")
 
     webhook = os.environ.get("DISCORD_WEBHOOK") or config.get("webhook", "")
-    if not webhook:
-        print("WARN: Kein DISCORD_WEBHOOK konfiguriert")
-
     watchlist = [n.strip() for n in (config.get("watchlist") or []) if n.strip()]
     self_name = (config.get("self") or "").strip()
     print(f"INFO: Watchlist: {watchlist}")
@@ -358,7 +418,7 @@ def run_normal():
 
     advance = int(config.get("months_advance", 3))
     federation = config.get("federation", "TTVN")
-    circuit = config.get("circuit", "TTVN-Race 26")
+    circuit = config.get("circuit", "TTVN-Race 27")
 
     notifications = []
     all_current_tournaments = {}
@@ -368,7 +428,7 @@ def run_normal():
     for (y, m) in months:
         date_param = f"{y:04d}-{m:02d}-01"
         url = (
-            f"https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendar"
+            f"{BASE_URL}/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendar"
             f"?circuit={quote_plus(circuit)}&federation={federation}&date={date_param}"
         )
         print(f"INFO: Lade {url}")
@@ -378,7 +438,9 @@ def run_normal():
             print(f"WARN: konnte {url} nicht laden: {type(e).__name__}: {e}")
             continue
         tournaments = parse_calendar(html, url)
-        print(f"INFO: → {len(tournaments)} Turniere gefunden")
+        print(f"INFO: → {len(tournaments)} Turniere gefunden (HTML {len(html)} Bytes)")
+        if len(tournaments) == 0 and len(html) > 1000:
+            print(f"DEBUG: erste 800 Zeichen: {html[:800]!r}")
         for t in tournaments:
             all_current_tournaments[t["id"]] = t
 
@@ -449,9 +511,9 @@ def run_normal():
             previous = set(watched_state.get(tid, {}).get("watched_present", []))
             currently_present = []
             for w_name in watchlist:
-                m = find_in_list(all_angemeldete, w_name)
-                if m:
-                    currently_present.append(m)
+                m2 = find_in_list(all_angemeldete, w_name)
+                if m2:
+                    currently_present.append(m2)
 
             currently_present_set = set(currently_present)
             new_present = currently_present_set - previous
@@ -490,7 +552,6 @@ def run_normal():
                 else:
                     status = "none"
                 prev_status = self_status.get(tid, {}).get("status", "none")
-
                 if prev_status == "wait" and status == "main" and tid not in promoted_notified and not is_first_run:
                     notifications.append({
                         "embed": {
@@ -505,10 +566,8 @@ def run_normal():
                         }
                     })
                     promoted_notified.add(tid)
-
                 if status == "none" and tid in promoted_notified:
                     promoted_notified.discard(tid)
-
                 self_status[tid] = {"status": status}
                 if status != "none":
                     print(f"INFO: Self-Status Turnier {tid}: {status}")
@@ -562,7 +621,6 @@ def run_normal():
 # ===== Warteliste-Modus =====
 
 def run_waitlist():
-    """Checkt nur Turniere, bei denen self auf Warteliste UND wir im Zeitfenster sind."""
     print(f"INFO: Watcher (waitlist) startet um {datetime.now().isoformat()}")
     config = load_config()
     state = load_state()
@@ -586,7 +644,6 @@ def run_waitlist():
             continue
         meldeschluss_str = info.get("meldeschluss")
         if not meldeschluss_str:
-            print(f"INFO: Turnier {tid}: self auf Warteliste, aber kein Meldeschluss im State → überspringe")
             continue
         meldeschluss = parse_date_de(meldeschluss_str)
         turnier_dt = parse_tournament_date(info.get("date", ""))
@@ -602,7 +659,6 @@ def run_waitlist():
     notifications = []
     for tid, info in candidates:
         if tid in promoted_notified:
-            print(f"INFO: Turnier {tid}: schon als nachgerückt gemeldet, überspringe")
             continue
         print(f"INFO: Prüfe Turnier {tid} ({info.get('verein', '')})")
         try:
@@ -610,7 +666,6 @@ def run_waitlist():
         except Exception as e:
             print(f"WARN: detail {tid}: {type(e).__name__}: {e}")
             continue
-
         competition_urls = parse_detail_competition_urls(detail_html)
         all_main = []
         all_wait = []
@@ -626,9 +681,8 @@ def run_waitlist():
 
         in_main = find_in_list(all_main, self_name)
         in_wait = find_in_list(all_wait, self_name)
-
         if in_main:
-            print(f"INFO: 🎉 Turnier {tid}: nachgerückt!")
+            print(f"INFO: Turnier {tid}: nachgerückt!")
             notifications.append({
                 "embed": {
                     "title": f"🎉 Nachgerückt! {info.get('verein', '')}",
