@@ -463,7 +463,7 @@
     "871560": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 06.02.2027 10:30 Uhr",
-      "kapazitaet": "5/16",
+      "kapazitaet": "4/16",
       "meldeschluss": "2027-02-04 18:00",
       "region": "Hannover",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871560&date=2027-02-01",
@@ -498,12 +498,12 @@
       "region": "Harburg-Land",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871622&date=2027-01-01",
       "verein": "TSV Stelle",
-      "warteliste": "2"
+      "warteliste": "3"
     },
     "871623": {
       "altersklasse": "Damen/Herren",
       "date": "Fr. 01.01.2027 18:30 Uhr",
-      "kapazitaet": "2/16",
+      "kapazitaet": "1/16",
       "meldeschluss": "2026-12-31 18:00",
       "region": "Harburg-Land",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871623&date=2027-01-01",
@@ -523,7 +523,7 @@
     "871840": {
       "altersklasse": "Damen/Herren",
       "date": "So. 24.01.2027 11:30 Uhr",
-      "kapazitaet": "9/16",
+      "kapazitaet": "8/16",
       "meldeschluss": "2027-01-23 18:00",
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871840&date=2027-01-01",
@@ -613,7 +613,7 @@
     "872940": {
       "altersklasse": "Damen/Herren",
       "date": "So. 28.03.2027 11:00 Uhr",
-      "kapazitaet": "14/16",
+      "kapazitaet": "13/16",
       "meldeschluss": "2027-03-27 18:00",
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=872940&date=2027-03-01",
@@ -790,7 +790,7 @@
       "watched_present": []
     },
     "871560": {
-      "all_participants_count": 11,
+      "all_participants_count": 12,
       "watched_present": []
     },
     "871561": {
@@ -802,11 +802,11 @@
       "watched_present": []
     },
     "871622": {
-      "all_participants_count": 18,
+      "all_participants_count": 19,
       "watched_present": []
     },
     "871623": {
-      "all_participants_count": 14,
+      "all_participants_count": 15,
       "watched_present": []
     },
     "871706": {
@@ -817,7 +817,7 @@
       ]
     },
     "871840": {
-      "all_participants_count": 7,
+      "all_participants_count": 8,
       "watched_present": []
     },
     "871841": {
@@ -856,7 +856,7 @@
       "watched_present": []
     },
     "872940": {
-      "all_participants_count": 2,
+      "all_participants_count": 3,
       "watched_present": []
     },
     "872941": {
