@@ -498,7 +498,7 @@
       "region": "Harburg-Land",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871622&date=2027-01-01",
       "verein": "TSV Stelle",
-      "warteliste": "5"
+      "warteliste": "6"
     },
     "871623": {
       "altersklasse": "Damen/Herren",
@@ -508,7 +508,7 @@
       "region": "Harburg-Land",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871623&date=2027-01-01",
       "verein": "TSV Stelle",
-      "warteliste": "1"
+      "warteliste": "3"
     },
     "871706": {
       "altersklasse": "Damen/Herren",
@@ -804,11 +804,11 @@
       "watched_present": []
     },
     "871622": {
-      "all_participants_count": 21,
+      "all_participants_count": 22,
       "watched_present": []
     },
     "871623": {
-      "all_participants_count": 17,
+      "all_participants_count": 19,
       "watched_present": []
     },
     "871706": {
