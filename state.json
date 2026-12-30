@@ -118,6 +118,12 @@
     "871841": {
       "status": "none"
     },
+    "872180": {
+      "status": "none"
+    },
+    "872201": {
+      "status": "none"
+    },
     "872220": {
       "status": "none"
     },
@@ -179,6 +185,24 @@
       "status": "none"
     },
     "873921": {
+      "status": "none"
+    },
+    "873980": {
+      "status": "none"
+    },
+    "874000": {
+      "status": "none"
+    },
+    "874001": {
+      "status": "none"
+    },
+    "874002": {
+      "status": "none"
+    },
+    "874180": {
+      "status": "none"
+    },
+    "874240": {
       "status": "none"
     }
   },
@@ -311,7 +335,7 @@
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=870975&date=2027-01-01",
       "verein": "TTC Grün-Gelb Braunschweig",
-      "warteliste": "3"
+      "warteliste": "2"
     },
     "870977": {
       "altersklasse": "Damen/Herren",
@@ -321,7 +345,7 @@
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=870977&date=2027-01-01",
       "verein": "TTC Grün-Gelb Braunschweig",
-      "warteliste": "4"
+      "warteliste": "3"
     },
     "870978": {
       "altersklasse": "Damen/Herren",
@@ -476,7 +500,7 @@
     "871345": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 09.01.2027 17:35 Uhr",
-      "kapazitaet": "5/16",
+      "kapazitaet": "4/16",
       "meldeschluss": "2027-01-07 14:32",
       "region": "Diepholz",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871345&date=2027-01-01",
@@ -531,17 +555,17 @@
       "region": "Harburg-Land",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871622&date=2027-01-01",
       "verein": "TSV Stelle",
-      "warteliste": "4"
+      "warteliste": "3"
     },
     "871623": {
       "altersklasse": "Damen/Herren",
       "date": "Fr. 01.01.2027 18:30 Uhr",
-      "kapazitaet": "0/16",
+      "kapazitaet": "1/16",
       "meldeschluss": "2026-12-31 18:00",
       "region": "Harburg-Land",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871623&date=2027-01-01",
       "verein": "TSV Stelle",
-      "warteliste": "1"
+      "warteliste": "-"
     },
     "871706": {
       "altersklasse": "Damen/Herren",
@@ -572,6 +596,26 @@
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871841&date=2027-01-01",
       "verein": "RSV Braunschweig",
       "warteliste": "1"
+    },
+    "872180": {
+      "altersklasse": "Damen/Herren",
+      "date": "Sa. 09.01.2027 10:00 Uhr",
+      "kapazitaet": "11/11",
+      "meldeschluss": "2027-01-08 18:00",
+      "region": "Hameln",
+      "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=872180&date=2027-01-01",
+      "verein": "TuS Rohden-Segelhorst",
+      "warteliste": "-"
+    },
+    "872201": {
+      "altersklasse": "Damen/Herren",
+      "date": "Sa. 09.01.2027 13:00 Uhr",
+      "kapazitaet": "11/11",
+      "meldeschluss": "2027-01-08 18:00",
+      "region": "Hameln",
+      "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=872201&date=2027-01-01",
+      "verein": "TuS Rohden-Segelhorst",
+      "warteliste": "-"
     },
     "872220": {
       "altersklasse": "Damen/Herren",
@@ -606,17 +650,17 @@
     "872640": {
       "altersklasse": "Damen/Herren",
       "date": "Fr. 15.01.2027 20:00 Uhr",
-      "kapazitaet": "0/12",
+      "kapazitaet": "1/12",
       "meldeschluss": "2027-01-14 18:00",
       "region": "Nienburg",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=872640&date=2027-01-01",
       "verein": "TSV Eystrup",
-      "warteliste": "5"
+      "warteliste": "7"
     },
     "872700": {
       "altersklasse": "Damen/Herren",
       "date": "Fr. 01.01.2027 14:00 Uhr",
-      "kapazitaet": "4/16",
+      "kapazitaet": "5/16",
       "meldeschluss": "2026-12-31 18:00",
       "region": "Hannover",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=872700&date=2027-01-01",
@@ -641,7 +685,7 @@
       "region": "Hannover",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=872703&date=2027-01-01",
       "verein": "TuS Altwarmbüchen",
-      "warteliste": "7"
+      "warteliste": "5"
     },
     "872940": {
       "altersklasse": "Damen/Herren",
@@ -782,6 +826,66 @@
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=873921&date=2027-01-01",
       "verein": "TTC Grün-Gelb Braunschweig",
       "warteliste": "-"
+    },
+    "873980": {
+      "altersklasse": "Damen/Herren",
+      "date": "Sa. 09.01.2027 14:45 Uhr",
+      "kapazitaet": "11/11",
+      "meldeschluss": "2027-01-08 18:00",
+      "region": "Hannover",
+      "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=873980&date=2027-01-01",
+      "verein": "TTSG Wennigsen",
+      "warteliste": "-"
+    },
+    "874000": {
+      "altersklasse": "Damen/Herren",
+      "date": "Sa. 23.01.2027 14:45 Uhr",
+      "kapazitaet": "11/11",
+      "meldeschluss": "2027-01-22 18:00",
+      "region": "Hannover",
+      "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=874000&date=2027-01-01",
+      "verein": "TTSG Wennigsen",
+      "warteliste": "-"
+    },
+    "874001": {
+      "altersklasse": "Damen/Herren",
+      "date": "Sa. 27.02.2027 14:45 Uhr",
+      "kapazitaet": "10/11",
+      "meldeschluss": "2027-02-26 18:00",
+      "region": "Hannover",
+      "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=874001&date=2027-02-01",
+      "verein": "TTSG Wennigsen",
+      "warteliste": "-"
+    },
+    "874002": {
+      "altersklasse": "Damen/Herren",
+      "date": "Sa. 20.03.2027 14:45 Uhr",
+      "kapazitaet": "10/11",
+      "meldeschluss": "2027-03-19 18:00",
+      "region": "Hannover",
+      "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=874002&date=2027-03-01",
+      "verein": "TTSG Wennigsen",
+      "warteliste": "-"
+    },
+    "874180": {
+      "altersklasse": "Damen/Herren",
+      "date": "Sa. 23.01.2027 14:00 Uhr",
+      "kapazitaet": "14/16",
+      "meldeschluss": "2027-01-22 18:00",
+      "region": "Friesland/Wilhelmshaven",
+      "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=874180&date=2027-01-01",
+      "verein": "MTV Jever",
+      "warteliste": "-"
+    },
+    "874240": {
+      "altersklasse": "Damen/Herren",
+      "date": "Fr. 29.01.2027 20:00 Uhr",
+      "kapazitaet": "8/13",
+      "meldeschluss": "2027-01-28 18:00",
+      "region": "Oldenburg-Stadt",
+      "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=874240&date=2027-01-01",
+      "verein": "VfB Oldenburg",
+      "warteliste": "-"
     }
   },
   "watched": {
@@ -846,11 +950,11 @@
       "watched_present": []
     },
     "870975": {
-      "all_participants_count": 16,
+      "all_participants_count": 15,
       "watched_present": []
     },
     "870977": {
-      "all_participants_count": 17,
+      "all_participants_count": 16,
       "watched_present": []
     },
     "870978": {
@@ -927,7 +1031,7 @@
       ]
     },
     "871345": {
-      "all_participants_count": 11,
+      "all_participants_count": 12,
       "watched_present": []
     },
     "871540": {
@@ -947,11 +1051,11 @@
       "watched_present": []
     },
     "871622": {
-      "all_participants_count": 20,
+      "all_participants_count": 19,
       "watched_present": []
     },
     "871623": {
-      "all_participants_count": 17,
+      "all_participants_count": 15,
       "watched_present": []
     },
     "871706": {
@@ -967,6 +1071,14 @@
     },
     "871841": {
       "all_participants_count": 17,
+      "watched_present": []
+    },
+    "872180": {
+      "all_participants_count": 0,
+      "watched_present": []
+    },
+    "872201": {
+      "all_participants_count": 0,
       "watched_present": []
     },
     "872220": {
@@ -985,11 +1097,11 @@
       "watched_present": []
     },
     "872640": {
-      "all_participants_count": 17,
+      "all_participants_count": 18,
       "watched_present": []
     },
     "872700": {
-      "all_participants_count": 12,
+      "all_participants_count": 11,
       "watched_present": []
     },
     "872702": {
@@ -997,7 +1109,7 @@
       "watched_present": []
     },
     "872703": {
-      "all_participants_count": 23,
+      "all_participants_count": 21,
       "watched_present": []
     },
     "872940": {
@@ -1053,6 +1165,30 @@
       "watched_present": []
     },
     "873921": {
+      "all_participants_count": 5,
+      "watched_present": []
+    },
+    "873980": {
+      "all_participants_count": 0,
+      "watched_present": []
+    },
+    "874000": {
+      "all_participants_count": 0,
+      "watched_present": []
+    },
+    "874001": {
+      "all_participants_count": 1,
+      "watched_present": []
+    },
+    "874002": {
+      "all_participants_count": 1,
+      "watched_present": []
+    },
+    "874180": {
+      "all_participants_count": 2,
+      "watched_present": []
+    },
+    "874240": {
       "all_participants_count": 5,
       "watched_present": []
     }
