@@ -199,6 +199,9 @@
     "874002": {
       "status": "none"
     },
+    "874003": {
+      "status": "none"
+    },
     "874180": {
       "status": "none"
     },
@@ -215,7 +218,7 @@
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=870902&date=2027-01-01",
       "verein": "ESV Wolfenbüttel",
-      "warteliste": "6"
+      "warteliste": "5"
     },
     "870904": {
       "altersklasse": "Damen/Herren",
@@ -420,7 +423,7 @@
     "871044": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 02.01.2027 18:30 Uhr",
-      "kapazitaet": "2/13",
+      "kapazitaet": "4/13",
       "meldeschluss": "2027-01-01 18:00",
       "region": "Ems-Vechte",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871044&date=2027-01-01",
@@ -445,7 +448,7 @@
       "region": "Ems-Vechte",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871061&date=2027-01-01",
       "verein": "TV Meppen",
-      "warteliste": "1"
+      "warteliste": "-"
     },
     "871062": {
       "altersklasse": "Damen/Herren",
@@ -867,6 +870,16 @@
       "verein": "TTSG Wennigsen",
       "warteliste": "-"
     },
+    "874003": {
+      "altersklasse": "Damen/Herren",
+      "date": "Sa. 03.04.2027 14:45 Uhr",
+      "kapazitaet": "8/11",
+      "meldeschluss": "2027-04-02 18:00",
+      "region": "Hannover",
+      "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=874003&date=2027-04-01",
+      "verein": "TTSG Wennigsen",
+      "warteliste": "-"
+    },
     "874180": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 23.01.2027 14:00 Uhr",
@@ -890,7 +903,7 @@
   },
   "watched": {
     "870902": {
-      "all_participants_count": 18,
+      "all_participants_count": 17,
       "watched_present": []
     },
     "870904": {
@@ -988,7 +1001,7 @@
       ]
     },
     "871044": {
-      "all_participants_count": 11,
+      "all_participants_count": 9,
       "watched_present": []
     },
     "871060": {
@@ -998,7 +1011,7 @@
       ]
     },
     "871061": {
-      "all_participants_count": 14,
+      "all_participants_count": 13,
       "watched_present": [
         "Rischer, Timo"
       ]
@@ -1182,6 +1195,10 @@
     },
     "874002": {
       "all_participants_count": 2,
+      "watched_present": []
+    },
+    "874003": {
+      "all_participants_count": 3,
       "watched_present": []
     },
     "874180": {
