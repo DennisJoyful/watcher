@@ -64,9 +64,6 @@
     "871043": {
       "status": "none"
     },
-    "871044": {
-      "status": "none"
-    },
     "871060": {
       "status": "none"
     },
@@ -228,7 +225,7 @@
       "region": "Leer",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=870904&date=2027-01-01",
       "verein": "TV Oldersum",
-      "warteliste": "2"
+      "warteliste": "-"
     },
     "870905": {
       "altersklasse": "Damen/Herren",
@@ -238,7 +235,7 @@
       "region": "Leer",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=870905&date=2027-01-01",
       "verein": "TV Oldersum",
-      "warteliste": "3"
+      "warteliste": "-"
     },
     "870906": {
       "altersklasse": "Damen/Herren",
@@ -298,12 +295,12 @@
       "region": "Peine",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=870925&date=2027-01-01",
       "verein": "SV Arminia Vechelde",
-      "warteliste": "1"
+      "warteliste": "-"
     },
     "870927": {
       "altersklasse": "Damen/Herren",
       "date": "Fr. 01.01.2027 19:00 Uhr",
-      "kapazitaet": "2/16",
+      "kapazitaet": "0/16",
       "meldeschluss": "2026-12-31 18:00",
       "region": "Peine",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=870927&date=2027-01-01",
@@ -338,7 +335,7 @@
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=870975&date=2027-01-01",
       "verein": "TTC Grün-Gelb Braunschweig",
-      "warteliste": "3"
+      "warteliste": "2"
     },
     "870977": {
       "altersklasse": "Damen/Herren",
@@ -348,7 +345,7 @@
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=870977&date=2027-01-01",
       "verein": "TTC Grün-Gelb Braunschweig",
-      "warteliste": "3"
+      "warteliste": "1"
     },
     "870978": {
       "altersklasse": "Damen/Herren",
@@ -393,7 +390,7 @@
     "871040": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 02.01.2027 09:30 Uhr",
-      "kapazitaet": "1/13",
+      "kapazitaet": "3/13",
       "meldeschluss": "2027-01-01 18:00",
       "region": "Ems-Vechte",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871040&date=2027-01-01",
@@ -403,7 +400,7 @@
     "871042": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 02.01.2027 12:30 Uhr",
-      "kapazitaet": "1/13",
+      "kapazitaet": "2/13",
       "meldeschluss": "2027-01-01 18:00",
       "region": "Ems-Vechte",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871042&date=2027-01-01",
@@ -413,27 +410,17 @@
     "871043": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 02.01.2027 15:30 Uhr",
-      "kapazitaet": "0/13",
+      "kapazitaet": "1/13",
       "meldeschluss": "2027-01-01 18:00",
       "region": "Ems-Vechte",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871043&date=2027-01-01",
       "verein": "TV Meppen",
       "warteliste": "-"
     },
-    "871044": {
-      "altersklasse": "Damen/Herren",
-      "date": "Sa. 02.01.2027 18:30 Uhr",
-      "kapazitaet": "5/13",
-      "meldeschluss": "2027-01-01 18:00",
-      "region": "Ems-Vechte",
-      "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871044&date=2027-01-01",
-      "verein": "TV Meppen",
-      "warteliste": "-"
-    },
     "871060": {
       "altersklasse": "Damen/Herren",
       "date": "So. 03.01.2027 09:30 Uhr",
-      "kapazitaet": "1/13",
+      "kapazitaet": "0/13",
       "meldeschluss": "2027-01-02 18:00",
       "region": "Ems-Vechte",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871060&date=2027-01-01",
@@ -443,7 +430,7 @@
     "871061": {
       "altersklasse": "Damen/Herren",
       "date": "So. 03.01.2027 12:30 Uhr",
-      "kapazitaet": "1/13",
+      "kapazitaet": "2/13",
       "meldeschluss": "2027-01-02 18:00",
       "region": "Ems-Vechte",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871061&date=2027-01-01",
@@ -503,7 +490,7 @@
     "871345": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 09.01.2027 17:35 Uhr",
-      "kapazitaet": "6/16",
+      "kapazitaet": "5/16",
       "meldeschluss": "2027-01-07 14:32",
       "region": "Diepholz",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871345&date=2027-01-01",
@@ -518,7 +505,7 @@
       "region": "Diepholz",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871540&date=2027-01-01",
       "verein": "TuS Barenburg",
-      "warteliste": "2"
+      "warteliste": "3"
     },
     "871560": {
       "altersklasse": "Damen/Herren",
@@ -553,12 +540,12 @@
     "871622": {
       "altersklasse": "Damen/Herren",
       "date": "Fr. 01.01.2027 15:00 Uhr",
-      "kapazitaet": "0/16",
+      "kapazitaet": "1/16",
       "meldeschluss": "2026-12-31 18:00",
       "region": "Harburg-Land",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871622&date=2027-01-01",
       "verein": "TSV Stelle",
-      "warteliste": "3"
+      "warteliste": "-"
     },
     "871623": {
       "altersklasse": "Damen/Herren",
@@ -583,7 +570,7 @@
     "871840": {
       "altersklasse": "Damen/Herren",
       "date": "So. 24.01.2027 11:30 Uhr",
-      "kapazitaet": "3/16",
+      "kapazitaet": "2/16",
       "meldeschluss": "2027-01-23 18:00",
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871840&date=2027-01-01",
@@ -598,12 +585,12 @@
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871841&date=2027-01-01",
       "verein": "RSV Braunschweig",
-      "warteliste": "1"
+      "warteliste": "2"
     },
     "872180": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 09.01.2027 10:00 Uhr",
-      "kapazitaet": "10/11",
+      "kapazitaet": "11/11",
       "meldeschluss": "2027-01-08 18:00",
       "region": "Hameln",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=872180&date=2027-01-01",
@@ -613,7 +600,7 @@
     "872201": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 09.01.2027 13:00 Uhr",
-      "kapazitaet": "10/11",
+      "kapazitaet": "11/11",
       "meldeschluss": "2027-01-08 18:00",
       "region": "Hameln",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=872201&date=2027-01-01",
@@ -678,7 +665,7 @@
       "region": "Hannover",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=872702&date=2027-01-01",
       "verein": "TuS Altwarmbüchen",
-      "warteliste": "4"
+      "warteliste": "-"
     },
     "872703": {
       "altersklasse": "Damen/Herren",
@@ -688,7 +675,7 @@
       "region": "Hannover",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=872703&date=2027-01-01",
       "verein": "TuS Altwarmbüchen",
-      "warteliste": "2"
+      "warteliste": "-"
     },
     "872940": {
       "altersklasse": "Damen/Herren",
@@ -723,7 +710,7 @@
     "873781": {
       "altersklasse": "Damen/Herren",
       "date": "Mi. 13.01.2027 18:30 Uhr",
-      "kapazitaet": "9/15",
+      "kapazitaet": "8/15",
       "meldeschluss": "2027-01-12 18:00",
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=873781&date=2027-01-01",
@@ -748,12 +735,12 @@
       "region": "Friesland/Wilhelmshaven",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=873802&date=2027-01-01",
       "verein": "SG Cleverns-Sandel",
-      "warteliste": "1"
+      "warteliste": "-"
     },
     "873803": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 30.01.2027 17:00 Uhr",
-      "kapazitaet": "3/13",
+      "kapazitaet": "4/13",
       "meldeschluss": "2027-01-29 18:00",
       "region": "Friesland/Wilhelmshaven",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=873803&date=2027-01-01",
@@ -763,7 +750,7 @@
     "873840": {
       "altersklasse": "Damen/Herren",
       "date": "Mo. 01.02.2027 19:00 Uhr",
-      "kapazitaet": "1/12",
+      "kapazitaet": "0/12",
       "meldeschluss": "2027-01-31 00:00",
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=873840&date=2027-02-01",
@@ -773,7 +760,7 @@
     "873861": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 23.01.2027 12:17 Uhr",
-      "kapazitaet": "7/12",
+      "kapazitaet": "5/12",
       "meldeschluss": "2027-01-22 08:00",
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=873861&date=2027-01-01",
@@ -783,7 +770,7 @@
     "873880": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 23.01.2027 15:15 Uhr",
-      "kapazitaet": "8/11",
+      "kapazitaet": "7/11",
       "meldeschluss": "2027-01-22 01:00",
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=873880&date=2027-01-01",
@@ -793,7 +780,7 @@
     "873900": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 30.01.2027 12:11 Uhr",
-      "kapazitaet": "6/11",
+      "kapazitaet": "5/11",
       "meldeschluss": "2027-01-29 01:00",
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=873900&date=2027-01-01",
@@ -803,7 +790,7 @@
     "873901": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 30.01.2027 15:08 Uhr",
-      "kapazitaet": "6/11",
+      "kapazitaet": "5/11",
       "meldeschluss": "2027-01-29 02:00",
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=873901&date=2027-01-01",
@@ -813,7 +800,7 @@
     "873920": {
       "altersklasse": "Damen/Herren",
       "date": "So. 31.01.2027 11:47 Uhr",
-      "kapazitaet": "6/11",
+      "kapazitaet": "4/11",
       "meldeschluss": "2027-01-30 21:00",
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=873920&date=2027-01-01",
@@ -823,7 +810,7 @@
     "873921": {
       "altersklasse": "Damen/Herren",
       "date": "So. 31.01.2027 14:47 Uhr",
-      "kapazitaet": "3/11",
+      "kapazitaet": "2/11",
       "meldeschluss": "2027-01-30 01:00",
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=873921&date=2027-01-01",
@@ -883,7 +870,7 @@
     "874180": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 23.01.2027 14:00 Uhr",
-      "kapazitaet": "7/16",
+      "kapazitaet": "5/16",
       "meldeschluss": "2027-01-22 18:00",
       "region": "Friesland/Wilhelmshaven",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=874180&date=2027-01-01",
@@ -907,13 +894,13 @@
       "watched_present": []
     },
     "870904": {
-      "all_participants_count": 15,
+      "all_participants_count": 13,
       "watched_present": [
         "Rischer, Timo"
       ]
     },
     "870905": {
-      "all_participants_count": 16,
+      "all_participants_count": 13,
       "watched_present": [
         "Rischer, Timo"
       ]
@@ -943,13 +930,13 @@
       ]
     },
     "870925": {
-      "all_participants_count": 17,
+      "all_participants_count": 16,
       "watched_present": [
         "Rischer, Timo"
       ]
     },
     "870927": {
-      "all_participants_count": 14,
+      "all_participants_count": 16,
       "watched_present": [
         "Rischer, Timo"
       ]
@@ -963,11 +950,11 @@
       "watched_present": []
     },
     "870975": {
-      "all_participants_count": 16,
+      "all_participants_count": 15,
       "watched_present": []
     },
     "870977": {
-      "all_participants_count": 16,
+      "all_participants_count": 14,
       "watched_present": []
     },
     "870978": {
@@ -987,31 +974,27 @@
       "watched_present": []
     },
     "871040": {
-      "all_participants_count": 12,
+      "all_participants_count": 10,
       "watched_present": []
     },
     "871042": {
-      "all_participants_count": 12,
+      "all_participants_count": 11,
       "watched_present": []
     },
     "871043": {
-      "all_participants_count": 13,
+      "all_participants_count": 12,
       "watched_present": [
         "Schäpker, Tomte"
       ]
     },
-    "871044": {
-      "all_participants_count": 8,
-      "watched_present": []
-    },
     "871060": {
-      "all_participants_count": 12,
+      "all_participants_count": 13,
       "watched_present": [
         "Rischer, Timo"
       ]
     },
     "871061": {
-      "all_participants_count": 12,
+      "all_participants_count": 11,
       "watched_present": [
         "Rischer, Timo"
       ]
@@ -1044,11 +1027,11 @@
       ]
     },
     "871345": {
-      "all_participants_count": 10,
+      "all_participants_count": 11,
       "watched_present": []
     },
     "871540": {
-      "all_participants_count": 12,
+      "all_participants_count": 13,
       "watched_present": []
     },
     "871560": {
@@ -1064,7 +1047,7 @@
       "watched_present": []
     },
     "871622": {
-      "all_participants_count": 19,
+      "all_participants_count": 15,
       "watched_present": []
     },
     "871623": {
@@ -1079,19 +1062,19 @@
       ]
     },
     "871840": {
-      "all_participants_count": 13,
+      "all_participants_count": 14,
       "watched_present": []
     },
     "871841": {
-      "all_participants_count": 17,
+      "all_participants_count": 18,
       "watched_present": []
     },
     "872180": {
-      "all_participants_count": 1,
+      "all_participants_count": 0,
       "watched_present": []
     },
     "872201": {
-      "all_participants_count": 1,
+      "all_participants_count": 0,
       "watched_present": []
     },
     "872220": {
@@ -1118,11 +1101,11 @@
       "watched_present": []
     },
     "872702": {
-      "all_participants_count": 20,
+      "all_participants_count": 16,
       "watched_present": []
     },
     "872703": {
-      "all_participants_count": 18,
+      "all_participants_count": 16,
       "watched_present": []
     },
     "872940": {
@@ -1138,7 +1121,7 @@
       "watched_present": []
     },
     "873781": {
-      "all_participants_count": 6,
+      "all_participants_count": 7,
       "watched_present": []
     },
     "873800": {
@@ -1146,39 +1129,39 @@
       "watched_present": []
     },
     "873802": {
-      "all_participants_count": 14,
+      "all_participants_count": 13,
       "watched_present": []
     },
     "873803": {
-      "all_participants_count": 10,
+      "all_participants_count": 9,
       "watched_present": []
     },
     "873840": {
-      "all_participants_count": 11,
+      "all_participants_count": 12,
       "watched_present": []
     },
     "873861": {
-      "all_participants_count": 5,
+      "all_participants_count": 7,
       "watched_present": []
     },
     "873880": {
-      "all_participants_count": 3,
+      "all_participants_count": 4,
       "watched_present": []
     },
     "873900": {
-      "all_participants_count": 5,
+      "all_participants_count": 6,
       "watched_present": []
     },
     "873901": {
-      "all_participants_count": 5,
+      "all_participants_count": 6,
       "watched_present": []
     },
     "873920": {
-      "all_participants_count": 5,
+      "all_participants_count": 7,
       "watched_present": []
     },
     "873921": {
-      "all_participants_count": 8,
+      "all_participants_count": 9,
       "watched_present": []
     },
     "873980": {
@@ -1202,7 +1185,7 @@
       "watched_present": []
     },
     "874180": {
-      "all_participants_count": 9,
+      "all_participants_count": 11,
       "watched_present": []
     },
     "874240": {
