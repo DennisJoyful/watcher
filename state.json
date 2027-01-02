@@ -310,7 +310,7 @@
     "870973": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 02.01.2027 12:00 Uhr",
-      "kapazitaet": "0/13",
+      "kapazitaet": "2/13",
       "meldeschluss": "2027-01-01 01:00",
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=870973&date=2027-01-01",
@@ -320,7 +320,7 @@
     "870974": {
       "altersklasse": "Damen/Herren",
       "date": "Sa. 02.01.2027 15:00 Uhr",
-      "kapazitaet": "0/13",
+      "kapazitaet": "1/13",
       "meldeschluss": "2027-01-01 01:00",
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=870974&date=2027-01-01",
@@ -570,7 +570,7 @@
     "871840": {
       "altersklasse": "Damen/Herren",
       "date": "So. 24.01.2027 11:30 Uhr",
-      "kapazitaet": "2/16",
+      "kapazitaet": "1/16",
       "meldeschluss": "2027-01-23 18:00",
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871840&date=2027-01-01",
@@ -585,7 +585,7 @@
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=871841&date=2027-01-01",
       "verein": "RSV Braunschweig",
-      "warteliste": "2"
+      "warteliste": "3"
     },
     "872180": {
       "altersklasse": "Damen/Herren",
@@ -710,7 +710,7 @@
     "873781": {
       "altersklasse": "Damen/Herren",
       "date": "Mi. 13.01.2027 18:30 Uhr",
-      "kapazitaet": "8/15",
+      "kapazitaet": "7/15",
       "meldeschluss": "2027-01-12 18:00",
       "region": "Braunschweig",
       "url": "https://ttvn.click-tt.de/cgi-bin/WebObjects/nuLigaTTDE.woa/wa/tournamentCalendarDetail?circuit=TTVN-Race+27&federation=TTVN&tournament=873781&date=2027-01-01",
@@ -942,11 +942,11 @@
       ]
     },
     "870973": {
-      "all_participants_count": 13,
+      "all_participants_count": 11,
       "watched_present": []
     },
     "870974": {
-      "all_participants_count": 13,
+      "all_participants_count": 12,
       "watched_present": []
     },
     "870975": {
@@ -1062,11 +1062,11 @@
       ]
     },
     "871840": {
-      "all_participants_count": 14,
+      "all_participants_count": 15,
       "watched_present": []
     },
     "871841": {
-      "all_participants_count": 18,
+      "all_participants_count": 19,
       "watched_present": []
     },
     "872180": {
@@ -1121,7 +1121,7 @@
       "watched_present": []
     },
     "873781": {
-      "all_participants_count": 7,
+      "all_participants_count": 8,
       "watched_present": []
     },
     "873800": {
